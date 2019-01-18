@@ -128,5 +128,5 @@ Feel free to comment sections of `PIPELINE_VNOWCHI_sbatch.sh` and use `sbatch` i
 
 
 ### 7. View results
-* Plots are in /your/working/dir/CopyNumberPipeline/results/COUNTS
-* Statistical results are in /your/working/dir/CopyNumberPipeline/results/VNOWCHI_summary.txt
+* Plots are in `/your/working/dir/CopyNumberPipeline/results/COUNTS`
+* Statistical results are in `/your/working/dir/CopyNumberPipeline/results/VNOWCHI_summary.txt`
